@@ -1,0 +1,10 @@
+arxiv
+ddgs
+requests
+beautifulsoup4
+pypdf
+Pillow
+google-generativeai
+ollama
+schedule
+streamlit

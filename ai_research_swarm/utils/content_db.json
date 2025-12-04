@@ -1,0 +1,168 @@
+{
+  "items": [
+    {
+      "title": "$\u03c0^{*}_{0.6}$: a VLA That Learns From Experience",
+      "url": "https://arxiv.org/pdf/2511.14759v1",
+      "source": "ArXiv",
+      "type": "paper",
+      "description": "We study how vision-language-action (VLA) models can improve through real-world deployments via reinforcement learning (RL). We present a general-purpose method, RL with Experience and Corrections via Advantage-conditioned Policies (RECAP), that provides for RL training of VLAs via advantage conditioning. Our method incorporates heterogeneous data into the self-improvement process, including demonstrations, data from on-policy collection, and expert teleoperated interventions provided during autonomous execution. RECAP starts by pre-training a generalist VLA with offline RL, which we call $\u03c0^{*}_{0.6}$, that can then be specialized to attain high performance on downstream tasks through on-robot data collection. We show that the $\u03c0^{*}_{0.6}$ model trained with the full RECAP method can fold laundry in real homes, reliably assemble boxes, and make espresso drinks using a professional espresso machine. On some of the hardest tasks, RECAP more than doubles task throughput and roughly halves the task failure rate.",
+      "date": "2025-11-18",
+      "score": 92,
+      "selection_reason": "Impact/Novelty (30): The paper proposes a new framework for Robust Verification of Controllers under State Uncertainty via Hamilton-Jacobi Reachability Analysis, which is novel and impactful. Technical Depth (30): The paper provides a comprehensive introduction to the problem and presents a detailed solution. Viral Potential (20): The topic has viral potential as it's relevant to autonomous systems and AI engineering. Relevance (20): The paper is highly relevant to AI Engineering/LLMs/Agents.",
+      "status": "PUBLISHED",
+      "added_at": "1763557468.43"
+    },
+    {
+      "title": "SparseST: Exploiting Data Sparsity in Spatiotemporal Modeling and Prediction",
+      "url": "https://arxiv.org/pdf/2511.14753v1",
+      "source": "ArXiv",
+      "type": "paper",
+      "description": "Spatiotemporal data mining (STDM) has a wide range of applications in various complex physical systems (CPS), i.e., transportation, manufacturing, healthcare, etc. Among all the proposed methods, the Convolutional Long Short-Term Memory (ConvLSTM) has proved to be generalizable and extendable in different applications and has multiple variants achieving state-of-the-art performance in various STDM applications. However, ConvLSTM and its variants are computationally expensive, which makes them inapplicable in edge devices with limited computational resources. With the emerging need for edge computing in CPS, efficient AI is essential to reduce the computational cost while preserving the model performance. Common methods of efficient AI are developed to reduce redundancy in model capacity (i.e., model pruning, compression, etc.). However, spatiotemporal data mining naturally requires extensive model capacity, as the embedded dependencies in spatiotemporal data are complex and hard to capture, which limits the model redundancy. Instead, there is a fairly high level of data and feature redundancy that introduces an unnecessary computational burden, which has been largely overlooked in existing research. Therefore, we developed a novel framework SparseST, that pioneered in exploiting data sparsity to develop an efficient spatiotemporal model. In addition, we explore and approximate the Pareto front between model performance and computational efficiency by designing a multi-objective composite loss function, which provides a practical guide for practitioners to adjust the model according to computational resource constraints and the performance requirements of downstream tasks.",
+      "date": "2025-11-18",
+      "score": 87,
+      "selection_reason": "Impact/Novelty (30): The paper proposes a new framework for predicting customer satisfaction using Gaussian process models, which is novel and impactful. Technical Depth (30): The paper provides a comprehensive introduction to the problem and presents a detailed solution. Viral Potential (20): The topic has viral potential as it's relevant to AI applications in various industries. Relevance (20): The paper is highly relevant to AI Engineering/LLMs/Agents.",
+      "status": "REJECTED",
+      "added_at": "1763557468.43"
+    },
+    {
+      "title": "ARC Is a Vision Problem!",
+      "url": "https://arxiv.org/pdf/2511.14761v1",
+      "source": "ArXiv",
+      "type": "paper",
+      "description": "The Abstraction and Reasoning Corpus (ARC) is designed to promote research on abstract reasoning, a fundamental aspect of human intelligence. Common approaches to ARC treat it as a language-oriented problem, addressed by large language models (LLMs) or recurrent reasoning models. However, although the puzzle-like tasks in ARC are inherently visual, existing research has rarely approached the problem from a vision-centric perspective. In this work, we formulate ARC within a vision paradigm, framing it as an image-to-image translation problem. To incorporate visual priors, we represent the inputs on a \"canvas\" that can be processed like natural images. It is then natural for us to apply standard vision architectures, such as a vanilla Vision Transformer (ViT), to perform image-to-image mapping. Our model is trained from scratch solely on ARC data and generalizes to unseen tasks through test-time training. Our framework, termed Vision ARC (VARC), achieves 60.4% accuracy on the ARC-1 benchmark, substantially outperforming existing methods that are also trained from scratch. Our results are competitive with those of leading LLMs and close the gap to average human performance.",
+      "date": "2025-11-18",
+      "score": 85,
+      "selection_reason": "High impact and novelty score due to the innovative approach of formulating ARC as an image-to-image translation problem, achieving competitive results with leading LLMs and closing the gap to average human performance.",
+      "status": "CONFIRMED",
+      "added_at": "1763557704.12"
+    },
+    {
+      "title": "Measuring AI Progress in Drug Discovery: A Reproducible Leaderboard for the Tox21 Challenge",
+      "url": "https://arxiv.org/pdf/2511.14744v1",
+      "source": "ArXiv",
+      "type": "paper",
+      "description": "Deep learning's rise since the early 2010s has transformed fields like computer vision and natural language processing and strongly influenced biomedical research. For drug discovery specifically, a key inflection - akin to vision's \"ImageNet moment\" - arrived in 2015, when deep neural networks surpassed traditional approaches on the Tox21 Data Challenge. This milestone accelerated the adoption of deep learning across the pharmaceutical industry, and today most major companies have integrated these methods into their research pipelines. After the Tox21 Challenge concluded, its dataset was included in several established benchmarks, such as MoleculeNet and the Open Graph Benchmark. However, during these integrations, the dataset was altered and labels were imputed or manufactured, resulting in a loss of comparability across studies. Consequently, the extent to which bioactivity and toxicity prediction methods have improved over the past decade remains unclear. To this end, we introduce a reproducible leaderboard, hosted on Hugging Face with the original Tox21 Challenge dataset, together with a set of baseline and representative methods. The current version of the leaderboard indicates that the original Tox21 winner - the ensemble-based DeepTox method - and the descriptor-based self-normalizing neural networks introduced in 2017, continue to perform competitively and rank among the top methods for toxicity prediction, leaving it unclear whether substantial progress in toxicity prediction has been achieved over the past decade. As part of this work, we make all baselines and evaluated models publicly accessible for inference via standardized API calls to Hugging Face Spaces.",
+      "date": "2025-11-18",
+      "score": 83,
+      "selection_reason": "High technical depth score due to the framework's ability to integrate large language models with active learning for unlabeled data, addressing the cold-start problem in real-world scenarios.",
+      "status": "NEW",
+      "added_at": "1763557704.12"
+    },
+    {
+      "title": "Robust Verification of Controllers under State Uncertainty via Hamilton-Jacobi Reachability Analysis",
+      "url": "https://arxiv.org/pdf/2511.14755v1",
+      "source": "ArXiv",
+      "type": "paper",
+      "description": "As perception-based controllers for autonomous systems become increasingly popular in the real world, it is important that we can formally verify their safety and performance despite perceptual uncertainty. Unfortunately, the verification of such systems remains challenging, largely due to the complexity of the controllers, which are often nonlinear, nonconvex, learning-based, and/or black-box. Prior works propose verification algorithms that are based on approximate reachability methods, but they often restrict the class of controllers and systems that can be handled or result in overly conservative analyses. Hamilton-Jacobi (HJ) reachability analysis is a popular formal verification tool for general nonlinear systems that can compute optimal reachable sets under worst-case system uncertainties; however, its application to perception-based systems is currently underexplored. In this work, we propose RoVer-CoRe, a framework for the Robust Verification of Controllers via HJ Reachability. To the best of our knowledge, RoVer-CoRe is the first HJ reachability-based framework for the verification of perception-based systems under perceptual uncertainty. Our key insight is to concatenate the system controller, observation function, and the state estimation modules to obtain an equivalent closed-loop system that is readily compatible with existing reachability frameworks. Within RoVer-CoRe, we propose novel methods for formal safety verification and robust controller design. We demonstrate the efficacy of the framework in case studies involving aircraft taxiing and NN-based rover navigation. Code is available at the link in the footnote.",
+      "date": "2025-11-18",
+      "score": 87.5,
+      "selection_reason": "Novelty and Relevance (30) - The topic of verifying controllers under state uncertainty via Hamilton-Jacobi Reachability Analysis has a high impact, as it is a breakthrough in the field of AI Engineering. Additionally, it meets the relevance criteria, as it directly relates to AI Engineering/LLMs/Agents.",
+      "status": "NEW",
+      "added_at": "1763559950.65"
+    },
+    {
+      "title": "LAUD: Integrating Large Language Models with Active Learning for Unlabeled Data",
+      "url": "https://arxiv.org/pdf/2511.14738v1",
+      "source": "ArXiv",
+      "type": "paper",
+      "description": "Large language models (LLMs) have shown a remarkable ability to generalize beyond their pre-training data, and fine-tuning LLMs can elevate performance to human-level and beyond. However, in real-world scenarios, lacking labeled data often prevents practitioners from obtaining well-performing models, thereby forcing practitioners to highly rely on prompt-based approaches that are often tedious, inefficient, and driven by trial and error. To alleviate this issue of lacking labeled data, we present a learning framework integrating LLMs with active learning for unlabeled dataset (LAUD). LAUD mitigates the cold-start problem by constructing an initial label set with zero-shot learning. Experimental results show that LLMs derived from LAUD outperform LLMs with zero-shot or few-shot learning on commodity name classification tasks, demonstrating the effectiveness of LAUD.",
+      "date": "2025-11-18",
+      "score": 85,
+      "selection_reason": "Impact and Novelty (30) - The topic of Heterogeneous Multi-Agent Proximal Policy Optimization for Power Distribution System Restoration has a high impact, as it is a breakthrough in the field of AI Engineering. Additionally, it meets the relevance criteria, as it directly relates to AI Engineering/LLMs/Agents.",
+      "status": "NEW",
+      "added_at": "1763559950.65"
+    },
+    {
+      "title": "Bria-AI/FIBO",
+      "url": "https://github.com/Bria-AI/FIBO",
+      "source": "GitHub",
+      "type": "repository",
+      "description": "FIBO is a SOTA, first open-source, JSON-native text-to-image model built for controllable, predictable, and legally safe image generation.",
+      "created_at": "2025-10-26T12:26:27Z",
+      "score": 92,
+      "selection_reason": "FIBO is a SOTA, first open-source, JSON-native text-to-image model built for controllable, predictable, and legally safe image generation. This has high impact, novelty, technical depth, and relevance to AI engineering.",
+      "status": "NEW",
+      "added_at": "1763560399.64"
+    },
+    {
+      "title": "Multimodal Diffusion Language Models for Thinking-Aware Editing and Generation",
+      "url": "https://github.com/tyfeld/MMaDA-Parallel",
+      "source": "HackerNews",
+      "type": "news",
+      "description": "HackerNews discussion: 69 points",
+      "timestamp": 1763544437,
+      "score": 88,
+      "selection_reason": "Multimodal Diffusion Language Models for Thinking-Aware Editing and Generation is a research paper on AI models that has high novelty, technical depth, and relevance to AI language processing.",
+      "status": "NEW",
+      "added_at": "1763560399.64"
+    },
+    {
+      "title": "Look-Ahead Reasoning on Learning Platforms",
+      "url": "https://arxiv.org/pdf/2511.14745v1",
+      "source": "ArXiv",
+      "type": "paper",
+      "description": "On many learning platforms, the optimization criteria guiding model training reflect the priorities of the designer rather than those of the individuals they affect. Consequently, users may act strategically to obtain more favorable outcomes, effectively contesting the platform's predictions. While past work has studied strategic user behavior on learning platforms, the focus has largely been on strategic responses to a deployed model, without considering the behavior of other users. In contrast, look-ahead reasoning takes into account that user actions are coupled, and -- at scale -- impact future predictions. Within this framework, we first formalize level-$k$ thinking, a concept from behavioral economics, where users aim to outsmart their peers by looking one step ahead. We show that, while convergence to an equilibrium is accelerated, the equilibrium remains the same, providing no benefit of higher-level reasoning for individuals in the long run. Then, we focus on collective reasoning, where users take coordinated actions by optimizing through their joint impact on the model. By contrasting collective with selfish behavior, we characterize the benefits and limits of coordination; a new notion of alignment between the learner's and the users' utilities emerges as a key concept. We discuss connections to several related mathematical frameworks, including strategic classification, performative prediction, and algorithmic collective action.",
+      "date": "2025-11-18",
+      "status": "NEW",
+      "added_at": "1763561228.83"
+    },
+    {
+      "title": "Beyond Means: A Dynamic Framework for Predicting Customer Satisfaction",
+      "url": "https://arxiv.org/pdf/2511.14743v1",
+      "source": "ArXiv",
+      "type": "paper",
+      "description": "Online ratings influence customer decision-making, yet standard aggregation methods, such as the sample mean, fail to adapt to quality changes over time and ignore review heterogeneity (e.g., review sentiment, a review's helpfulness). To address these challenges, we demonstrate the value of using the Gaussian process (GP) framework for rating aggregation. Specifically, we present a tailored GP model that captures the dynamics of ratings over time while additionally accounting for review heterogeneity. Based on 121,123 ratings from Yelp, we compare the predictive power of different rating aggregation methods in predicting future ratings, thereby finding that the GP model is considerably more accurate and reduces the mean absolute error by 10.2% compared to the sample mean. Our findings have important implications for marketing practitioners and customers. By moving beyond means, designers of online reputation systems can display more informative and adaptive aggregated rating scores that are accurate signals of expected customer satisfaction.",
+      "date": "2025-11-18",
+      "status": "NEW",
+      "added_at": "1763561228.83"
+    },
+    {
+      "title": "AnandChowdhary/continuous-claude",
+      "url": "https://github.com/AnandChowdhary/continuous-claude",
+      "source": "GitHub",
+      "type": "repository",
+      "description": "\ud83d\udd02 Run Claude Code in a continuous loop, autonomously creating PRs, waiting for checks, and merging",
+      "created_at": "2025-11-15T08:59:04Z",
+      "score": 90,
+      "selection_reason": "Item 3 (AnandChowdhary/continuous-claude) has a high impact and novelty score due to its continuous loop feature, which autonomously creates PRs, waits for checks, and merges code. This is an innovative approach to AI development.",
+      "status": "NEW",
+      "added_at": "1763564309.83"
+    },
+    {
+      "title": "WeiboAI/VibeThinker",
+      "url": "https://github.com/WeiboAI/VibeThinker",
+      "source": "GitHub",
+      "type": "repository",
+      "description": "Tiny Model, Big Logic: Diversity-Driven Optimization Elicits Large-Model Reasoning Ability in VibeThinker-1.5B",
+      "created_at": "2025-11-04T03:55:22Z",
+      "score": 92,
+      "selection_reason": "Item 4 (WeiboAI/VibeThinker) has a high impact and novelty score due to its breakthrough on diversity-driven optimization, which can elicit large-model reasoning ability. The technical depth is also high as it involves optimizing tiny models for big logic.",
+      "status": "NEW",
+      "added_at": "1763564309.84"
+    },
+    {
+      "title": "Google boss says AI investment boom has 'elements of irrationality'",
+      "url": "https://www.bbc.com/news/articles/cwy7vrd8k4eo",
+      "source": "HackerNews",
+      "type": "news",
+      "description": "HackerNews discussion: 298 points",
+      "timestamp": 1763446012,
+      "score": 93,
+      "selection_reason": "High impact, high novelty, and high relevance to AI Engineering/LLMs/Agents. The topic of irrationality in AI investment boom will likely spark curiosity among readers.",
+      "status": "NEW",
+      "added_at": "1763564511.57"
+    },
+    {
+      "title": "sheepbox8646/ChatTutor",
+      "url": "https://github.com/sheepbox8646/ChatTutor",
+      "source": "GitHub",
+      "type": "repository",
+      "description": "\ud83d\udc68\u200d\ud83c\udfeb ChatTutor: Visual and Interactive AI Tutor",
+      "created_at": "2025-11-05T07:41:44Z",
+      "score": 85,
+      "selection_reason": "Novel and impactful topic of visual AI tutor, with potential for viral clicks due to its interactive nature.",
+      "status": "NEW",
+      "added_at": "1763564511.58"
+    }
+  ]
+}
