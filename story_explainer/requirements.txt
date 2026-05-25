@@ -1,0 +1,6 @@
+arxiv
+pymupdf
+beautifulsoup4
+lxml
+markdownify
+requests
